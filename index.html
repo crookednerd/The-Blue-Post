@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Blue Post — Calgary Events Hub</title>
+  <meta name="description" content="Your comprehensive guide to Calgary community events, festivals, markets, and family fun.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600;700;900&family=Open+Sans:wght@400;500;600;700&family=OpenDyslexic:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="logo">
+        <h1>The Blue Post</h1>
+        <span class="tagline">Calgary's Community Events Hub</span>
+      </div>
+      <nav class="header-controls" aria-label="Accessibility controls">
+        <button id="dyslexia-toggle" class="a11y-btn" aria-pressed="false" title="Toggle Dyslexia Friendly Font">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
+          <span>Dyslexia Font</span>
+        </button>
+        <button id="contrast-toggle" class="a11y-btn" aria-pressed="false" title="Toggle High Contrast Mode">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 0 20z" fill="currentColor"/></svg>
+          <span>High Contrast</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Filter Bar -->
+  <section class="filter-bar" aria-label="Event filters">
+    <div class="filter-inner">
+      <div class="filter-group">
+        <label for="month-filter">Month</label>
+        <select id="month-filter">
+          <option value="all">All Months</option>
+          <option value="March">March</option>
+          <option value="April">April</option>
+          <option value="May">May</option>
+          <option value="June">June</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="category-filter">Category</label>
+        <select id="category-filter">
+          <option value="all">All Categories</option>
+          <option value="Family">Family</option>
+          <option value="Free">Free</option>
+          <option value="Couple">Couple</option>
+          <option value="Outdoor">Outdoor</option>
+        </select>
+      </div>
+      <div class="filter-group">
+        <label for="search-input">Search</label>
+        <input type="search" id="search-input" placeholder="Search events…" autocomplete="off">
+      </div>
+      <div class="filter-count" aria-live="polite">
+        Showing <strong id="event-count">0</strong> events
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main id="main">
+    <div id="events-grid" class="events-grid" role="list" aria-label="Events listing">
+      <!-- Cards injected by JS -->
+    </div>
+    <div id="no-results" class="no-results" hidden>
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <p>No events match your filters. Try broadening your search.</p>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="event-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-label="Event details" hidden>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+      <div id="modal-body">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 The Blue Post — Built for Calgary</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
